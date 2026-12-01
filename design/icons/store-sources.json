@@ -1,0 +1,30 @@
+[
+  {
+    "name": "youtube",
+    "package": "com.google.android.youtube.tv",
+    "page": "https://play.google.com/store/apps/details?id=com.google.android.youtube.tv&hl=ru",
+    "image": "https://play-lh.googleusercontent.com/OzCC2CEwKggMTTeFt_uAZ4Hp9W6b5_cGy29Pk36V-gAgh_w2ldR_2dVzo4B-7nClDUxo_mvkMG6LJ9o--ccvIw=s0-br30",
+    "bytes": 9979
+  },
+  {
+    "name": "kinopoisk",
+    "package": "ru.kinopoisk.tv",
+    "page": "https://play.google.com/store/apps/details?id=ru.kinopoisk.tv&hl=ru",
+    "image": "https://play-lh.googleusercontent.com/x2NrzZ9o0FX8al1egjSn_qa5_UUmfB7Cq4JTZyFOAB6jmxIdd4_8kyiLNQZJGhdY1tXC4lErCJR_JTcfNt_JSss=s0-br30",
+    "bytes": 80449
+  },
+  {
+    "name": "vk",
+    "package": "com.vkontakte.android",
+    "page": "https://play.google.com/store/apps/details?id=com.vkontakte.android&hl=ru",
+    "image": "https://play-lh.googleusercontent.com/7Nj8tVKVpSyxrmzh4WwcLqIoU3Nll4zEn8TVrVO740HgyCdMFYIzdf85rUcLCB0lYiSbxL7Gqy0uPbuFO6b0=s0-br30",
+    "bytes": 23466
+  },
+  {
+    "name": "rutube",
+    "package": "rtb.mobile.android",
+    "page": "https://play.google.com/store/apps/details?id=rtb.mobile.android&hl=ru",
+    "image": "https://play-lh.googleusercontent.com/G7ExUX7YujzEkqFvV3v00g-3DtZX9JPiVygeJTrd5RfCG1HVKhDYrYxcgDaf8Y-kvND-hhTMZPOtzzE-3fiadw=s0-br30",
+    "bytes": 11207
+  }
+]

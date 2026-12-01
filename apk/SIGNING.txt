@@ -1,0 +1,6 @@
+Android 1.7.0 / versionCode 11
+Verified v2/v3 and zipalign 4.
+Same certificate as published 1.5.2 / 1.6.0 / 1.6.1-compatible.
+Certificate SHA-256: 6303e5f4ae428fc035eaa332aa6f0e9da3f7a4774d3ccb1dd3782fff8ef4a6f4
+APK SHA-256: 51e61c28a24cd655ed455c6750aa6ad2def55520f0cc1c42ae2be1088c3b7a22
+No private key or password is published.
