@@ -1,9 +1,11 @@
 {
   "android": {
-    "version": "1.7.1",
+    "version": "1.7.2",
     "status": "signed-testing",
-    "file": "apk/GooseTV-1.7.1.apk",
-    "sha256": "4c3b7cc95b668415b56f0bbac2f49c4a17c67b108bcb0b504ea3188385897f64"
+    "file": "apk/GooseTV-1.7.2.apk",
+    "sha256": "a35457c9fe4b2d4bdfebb03f5e9599d6efd9461323873245ad0b5a2441daeab3",
+    "targetSdk": 37,
+    "minSdk": 24
   },
   "webos": {
     "version": "0.2.0",
