@@ -1,0 +1,2 @@
+93a7becb442168e60306454570057dad4fe4faff89f35db39a38fd8ebc9b0099  GooseTV-1.8.0-kotlin-test.apk
+e02716bbb025445b4f687300bfc54a9748f8afdc7b01ee783d96419cc6c9e777  GooseTV-LG-0.3.0-test.ipk
