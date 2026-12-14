@@ -1,2 +1,2 @@
-b4668bce74fb3846bc0d8a02a3d5d4661a6de61edaf4c858d886f9bb98712f2c  GooseTV-1.8.0.apk
+ce3bb5d6dc7fde97b33aaf01adfaef24b3f498a528b20c07abcdabb7da5c9484  GooseTV-1.8.0.apk
 27dfd5526caf7740addd67504479c9164fd2a7c505de5771b39dc5cd7dcb324c  GooseTV-LG-0.3.0-test.ipk
