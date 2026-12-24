@@ -11,9 +11,9 @@ body{max-width:1450px;background:radial-gradient(ellipse 75% 540px at 77% 9%,#3b
 <section><article><small>ANDROID TV　 ·　 БЕТА 1.8.0</small><h1>Главный экран<br><em>по-вашему.</em></h1><p>Поставьте любимые приложения в первый ряд, выберите обои и настройте часы. У каждого дома может быть свой профиль.</p>
 <button class="cta" onclick="document.querySelector('#download').showModal()">Скачать APK　↓</button>　<a href="#devices" style="display:inline-block;margin-top:14px">Подойдёт ли мне?</a><p class="small">Android 6.0+　 ·　 3,45 МБ　 ·　 Бесплатный тест</p></article>
 <aside id="screen"><div class="tv" tabindex="0" aria-label="Предпросмотр. Стрелки вправо и влево переключают приложения."><div class="launch">Гусь ТВ<div>Студия GusevMade</div></div><div class="panel"><div class="bar"><img src="icon.png" alt=""><span>Гусь ТВ</span><u>Таймер</u><u>Пульт</u><u>Профили</u><u>Все приложения</u><u>Настройки</u></div><div class="clock">Добро пожаловать<strong></strong><div id="day"></div></div><div class="dock"><span class="on">ТВ</span><span>Кино</span><span>Музыка</span><span>HDMI</span><span>+ Добавить</span></div></div></div><div class="stand"></div>
-<div id="themes"><button id="splash">Заставка</button><button id="home">Главный экран</button><button id="snow">Снег</button></div><p id="caption">Оригинальный фон заставки из APK 1.8.0</p></aside></section>
+<div id="themes"><button id="splash">Заставка</button><button id="home">Пример с обоями</button><button id="snow">Снег</button></div><p id="caption">Оригинальный фон заставки из APK 1.8.0</p></aside></section>
 <main class="intro"><div><b>Всё под рукой</b><p>Зажмите OK на плитке, чтобы изменить порядок приложений или их названия.</p></div><div><b>39 обоев на выбор</b><p>От ночного города до зимнего леса. Можно поставить свою фотографию.</p></div><div><b>Вечерний режим</b><p>Настройте часы и таймер сна. Возможность выключить экран зависит от прошивки.</p></div></main>
-<main id="devices"><small>СОВМЕСТИМОСТЬ</small><h2>Какая система у вашего телевизора?</h2><p>Посмотрите в настройках раздел «Об устройстве». У одной марки бывают телевизоры с разными системами.</p><div class="picker"></div><div class="guide" aria-live="polite"></div></main>
+<main id="devices"><small>СОВМЕСТИМОСТЬ</small><h2>Какая система у вашего телевизора?</h2><p>Посмотрите в настройках раздел «Об устройстве». У одной марки бывают телевизоры с разными системами.</p><div class="webhelp" style="margin-bottom:20px"><b>Открыть прямо на телевизоре</b><p>Введите в браузере телевизора адрес gusevmade.ru/Goosetv/tv/smart/ и добавьте его в закладки. Часы, обои и зимняя тема доступны без установки. Кнопка Home и запуск других приложений остаются за системой.</p><a href="smart/">Запустить Гусь ТВ в браузере →</a></div><div class="picker"></div><div class="guide" aria-live="polite"></div></main>
 <main id="gallery"><small>ИЗ СБОРКИ 1.8.0</small><h2>Примерьте обои на экран</h2><p>В каждой коллекции можно листать варианты. Нажмите на картинку, чтобы посмотреть её в макете.</p><div class="themes"></div><div style="margin-top:22px" class="row"><button id="prev">← Назад</button><span id="counter"></span><button id="next">Далее →</button></div></main>
 <main id="help"><small>ПЕРВЫЙ ЗАПУСК</small><h2>Как установить Гусь ТВ</h2><ol><li>Если у вас 1.7.x, сначала прочитайте ниже о смене подписи. Скачайте APK на компьютер и перенесите его на флешку.</li><li>Подключите флешку к Android TV. Откройте APK через файловый менеджер. Если потребуется, разрешите ему установку и после установки отключите разрешение.</li><li>Запустите Гусь ТВ из списка приложений. Проверьте кнопки пульта, прежде чем назначать главный экран.</li></ol></main>
 <details><summary>Как попробовать Plus без оплаты?</summary><p>Публичная 1.8.0 скачивается бесплатно. В отдельной бете 1.8.1 счётчик на 14 дней стартует при первом запуске без карты и регистрации. После двух недель в открытой бете функции сохраняются. Автоматического списания нет.</p></details>
@@ -66,7 +66,7 @@ document.querySelectorAll('.plan button').forEach((btn,i)=>btn.onclick=()=>{
 })
 </script>
 <footer>GUSEVMADE　 /　 Гусь ТВ　 ·　 <a href="https://github.com/nikita0071007/Goosetv">Проект на GitHub</a></footer>
-<dialog id="download"><small>ДО УСТАНОВКИ</small><h2>Гусь ТВ 1.8.0</h2><p>Для Android TV и Google TV. Это тестовая сборка. Если у вас 1.7.x, установка поверх неё невозможна. Удаление прежней версии сотрёт настройки. Сначала верните штатный лаунчер.</p><p>Уже установлена 1.8.0? Повторно скачивать не нужно.</p><a class="cta" style="text-decoration:none" href="../test-builds/GooseTV-1.8.0.apk">Скачать APK ↓</a> <button onclick="this.closest('dialog').close()">Закрыть</button><p><a href="https://github.com/nikita0071007/Goosetv/blob/main/test-builds/SHA256SUMS.txt">Проверить SHA-256</a></p></dialog>
+<dialog id="download"><small>ДО УСТАНОВКИ</small><h2>Гусь ТВ 1.8.0</h2><p>Это тестовый APK для Android TV и Google TV. На других Android-системах совместимость не подтверждена. Если у вас 1.7.x, установка поверх неё невозможна. Удаление прежней версии сотрёт настройки. Сначала верните штатный лаунчер.</p><p>Уже установлена 1.8.0? Повторно скачивать не нужно.</p><a class="cta" style="text-decoration:none" href="../test-builds/GooseTV-1.8.0.apk">Скачать APK ↓</a> <button onclick="this.closest('dialog').close()">Закрыть</button><p><a href="https://github.com/nikita0071007/Goosetv/blob/main/test-builds/SHA256SUMS.txt">Проверить SHA-256</a></p></dialog>
 <script>
 const tv=document.querySelector('.tv'),tiles=[...document.querySelectorAll('.dock span')],keys=[...document.querySelectorAll('#themes button')];let pos=0
 function select(i){pos=(i+5)%5;tiles.forEach((e,j)=>e.classList.toggle('on',pos===j))}
@@ -77,7 +77,7 @@ let page=0,wall=pics[6][0]
 function display(home){
  tv.classList.toggle('preview',home)
  tv.style.backgroundImage='url("'+(home?wall:'splash.jpg')+'")'
- $('#caption').textContent=home?'Макет главного экрана · переключайте плитки стрелками':'Оригинальный фон заставки из APK 1.8.0'
+ $('#caption').textContent=home?'Пример обоев · расположение плиток на телевизоре отличается':'Оригинальный фон заставки из APK 1.8.0'
  keys.slice(0,2).forEach((b,i)=>b.setAttribute('aria-pressed',i===Number(home)))
 }
 keys[0].onclick=()=>display(false);keys[1].onclick=()=>display(true);display(false)
@@ -98,15 +98,22 @@ const systems=[
 ['Android TV','Android TV и приставки · Android 6.0+','Скачайте тестовую 1.8.0. Основная 1.7.2 требует Android 7.0+. У 1.8.0 другая подпись, поэтому сначала прочитайте инструкцию по переходу.'],
 ['Google TV','Google TV · тот же APK','Установите 1.8.0 как приложение. Открытие по кнопке Home зависит от производителя и прошивки. Для каталога приложений менять системный лаунчер не требуется.'],
 ['LG webOS','LG webOS · тест 0.3.0','Это отдельное приложение для режима разработчика. Понадобятся компьютер, учётная запись LG и Developer Mode. Следите за сроком сеанса. Главный экран LG остаётся системным.'],
-['Samsung','Samsung Tizen · в разработке','Готовой сборки для установки пока нет. Для Tizen нужен отдельный пакет. Если к телевизору подключена приставка Android TV, установите APK на неё.'],
-['VIDAA','VIDAA · в разработке','Приложение пока не распространяется. Если в вашем Hisense установлена Google TV, выберите соответствующую вкладку.'],
-['Другие','Fire TV, Яндекс ТВ, Салют ТВ, Apple TV','Совместимость с Fire OS и фирменными системами на базе Android пока не проверена. Для Apple tvOS и Roku нужна отдельная разработка. Универсальный вариант — подключить Android TV по HDMI.']]
+['Samsung Tizen','Samsung · режим браузера','Откройте веб-версию через Internet. Попробуйте стрелки и OK. Отдельный проект для Tizen Studio подготовлен, подписанного WGT для вашей модели пока нет.'],
+['VIDAA','Hisense и другие ТВ с VIDAA','Откройте веб-версию в браузере, если он доступен. Совместимость пульта и сохранение настроек зависят от модели. Для Hisense с Google TV выберите вкладку Google TV.'],
+['Яндекс ТВ','Яндекс ТВ и ТВ Станция','На моделях с поддержкой сторонних APK попробуйте 1.8.0 с флешки. Откройте файл через приложение «Файлы» или доступный файловый менеджер. Если установка запрещена, используйте браузер. Замена Home не проверена.'],
+['Салют ТВ','Салют ТВ и SberBox','Если устройство поддерживает загрузку приложений через личный кабинет, скачайте APK 1.8.0 и добавьте файл через apps.sber.ru/my. Потребуется аккаунт, связанный с устройством. Работа лаунчера на вашей модели пока не подтверждена.'],
+['Fire TV','Amazon Fire TV','Сначала проверьте систему. Для Fire OS на базе Android 6+ возможен тест через ADB с компьютера. На Vega OS этот APK не устанавливается.'],
+['Другие','Другие Smart TV, Apple TV и Roku','При наличии современного браузера попробуйте веб-версию. Для tvOS и Roku пока нет собственных пакетов. Альтернатива для телевизора с HDMI — приставка Android TV.']]
 function device(n){
  const guide=$('.guide'), [_,name,info]=systems[n]
  guide.innerHTML='<b>'+name+'</b><p>'+info+'</p>'
- if(n<2)guide.innerHTML+='<button class="cta" onclick="document.querySelector(\'#download\').showModal()">Скачать 1.8.0</button>　<a href="#help">Инструкция</a><a href="'+root+'apk/GooseTV-1.7.2.apk">APK 1.7.2</a>'
+ if(n<2||n===5||n===6||n===7)guide.innerHTML+='<button class="cta" onclick="document.querySelector(\'#download\').showModal()">Скачать 1.8.0</button>　<a href="#help">Инструкция</a><a href="'+root+'apk/GooseTV-1.7.2.apk">APK 1.7.2</a>'
  else if(n===2)guide.innerHTML+='<a href="'+root+'test-builds/GooseTV-LG-0.3.0-test.ipk">Скачать IPK 0.3.0</a><a href="https://webostv.developer.lge.com/develop/getting-started/developer-mode-app">Инструкция LG</a>'
- else guide.innerHTML+='<a href="https://t.me/GooseTVru">Следить за выпусками</a>'
+ if(n===5)guide.innerHTML+='<a href="https://alice.yandex.ru/tvs-skills/search-and-control/install-apk/">Инструкция Яндекса</a>'
+ if(n===6)guide.innerHTML+='<a href="https://sberdevices.ru/help/tv/tv-apps/tv-apps-use/">Инструкция Сбера</a>'
+ if(n===7)guide.innerHTML+='<a href="https://developer.amazon.com/docs/fire-tv/installing-and-running-your-app">Инструкция Fire OS</a>'
+ if(n>=2)guide.innerHTML+='<a href="smart/">Открыть в браузере</a>'
+ if(n===3||n===4||n===8)guide.innerHTML+='<a href="https://t.me/GooseTVru">Следить за выпусками</a>'
  document.querySelectorAll('.picker button').forEach((b,i)=>b.setAttribute('aria-pressed',i===n))
 }
 systems.forEach(([label],i)=>{let b=document.createElement('button');b.textContent=label;b.onclick=()=>device(i);$('.picker').append(b)});device(0)
