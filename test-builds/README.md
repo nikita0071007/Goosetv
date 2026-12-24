@@ -1,5 +1,15 @@
 # Тестовые сборки Гусь ТВ
 
+## Бета 1.9.0 для Android TV и Google TV
+
+[Скачать APK](https://github.com/nikita0071007/Goosetv/raw/refs/heads/main/test-builds/GooseTV-1.9.0-beta.apk) · [Модели и ответы](https://gusevmade.ru/Goosetv/tv/#answers) · [40 пунктов проверки](https://github.com/nikita0071007/Goosetv/blob/main/test-builds/CHECK-1.9.md)
+
+Android 7.0+ (API 24). Устанавливается отдельно. Отключите другие помощники Home. Проверка на реальных ТВ продолжается.
+
+SHA-256 `95493492d754e9d8e3d7436897ea8d76e83513d5bc1dff6d67af8e47d1866e11`
+
+## Предыдущие сборки и другие платформы
+
 Здесь лежат **пробные** версии для тех, кто хочет помочь с проверкой. Это не релиз: что-то может работать не так. Стабильная версия — в папке [apk](../apk) и на странице [загрузок](../DOWNLOAD.md).
 
 Отзывы и ошибки присылайте в Telegram: https://t.me/GooseTVru
@@ -42,3 +52,4 @@ Linux / macOS: `sha256sum -c SHA256SUMS.txt`
 Windows (PowerShell): `Get-FileHash ИМЯ_ФАЙЛА -Algorithm SHA256` и сравнить с `SHA256SUMS.txt`.
 
 © Студия GusevMade. Все права защищены — см. [LICENSE](../LICENSE).
+

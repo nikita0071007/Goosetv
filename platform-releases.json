@@ -19,5 +19,13 @@
   "vidaa": {
     "version": "0.2.0",
     "status": "in-development-no-installer"
+  },
+  "android_beta": {
+    "version": "1.9.0-beta",
+    "minSdk": 24,
+    "file": "test-builds/GooseTV-1.9.0-beta.apk",
+    "sha256": "95493492d754e9d8e3d7436897ea8d76e83513d5bc1dff6d67af8e47d1866e11",
+    "status": "isolated-testing",
+    "package": "ru.moitv.launcher.lab190"
   }
 }
