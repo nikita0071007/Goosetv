@@ -1,11 +1,13 @@
 {
   "android": {
-    "version": "1.7.2",
-    "status": "signed-testing",
-    "file": "apk/GooseTV-1.7.2.apk",
-    "sha256": "a35457c9fe4b2d4bdfebb03f5e9599d6efd9461323873245ad0b5a2441daeab3",
-    "targetSdk": 37,
-    "minSdk": 24
+    "version": "1.9.1",
+    "versionCode": 19,
+    "minSdk": 24,
+    "targetSdk": 29,
+    "status": "signed",
+    "package": "ru.gusevmade.goosetv",
+    "file": "apk/GooseTV-1.9.1.apk",
+    "sha256": "e729a6460b08a3394f4d9a778e75295c86b906c7e8ee067c6a7dce7bf2983743"
   },
   "webos": {
     "version": "0.2.0",
@@ -27,5 +29,13 @@
     "sha256": "95493492d754e9d8e3d7436897ea8d76e83513d5bc1dff6d67af8e47d1866e11",
     "status": "isolated-testing",
     "package": "ru.moitv.launcher.lab190"
+  },
+  "android_legacy": {
+    "version": "1.7.2",
+    "status": "signed-testing",
+    "file": "apk/GooseTV-1.7.2.apk",
+    "sha256": "a35457c9fe4b2d4bdfebb03f5e9599d6efd9461323873245ad0b5a2441daeab3",
+    "targetSdk": 37,
+    "minSdk": 24
   }
 }
