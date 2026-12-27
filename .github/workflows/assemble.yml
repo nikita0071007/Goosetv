@@ -1,0 +1,21 @@
+name: Verify isolated 1.9 APK
+on:
+  push:
+    branches: [stage-apk-195]
+    paths: ['part-*']
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -eu
+          cat part-* > GooseTV-1.9.5.apk
+          echo "42239d78507f1c904f82660f1252335134690167ee5a1205b6e88bf6372ec739  GooseTV-1.9.5.apk" | sha256sum -c -
+          git config user.name "github-actions[bot]"
+          git config user.email "41.9.582+github-actions[bot]@users.noreply.github.com"
+          git add -f GooseTV-1.9.5.apk
+          git commit -m "Verify isolated APK against signed build checksum"
+          git push origin HEAD:stage-apk-195
