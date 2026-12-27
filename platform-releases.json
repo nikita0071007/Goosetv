@@ -1,13 +1,13 @@
 {
   "android": {
-    "version": "1.9.1",
-    "versionCode": 19,
+    "version": "1.9.2",
+    "versionCode": 20,
     "minSdk": 24,
     "targetSdk": 29,
     "status": "signed",
     "package": "ru.gusevmade.goosetv",
-    "file": "apk/GooseTV-1.9.1.apk",
-    "sha256": "e729a6460b08a3394f4d9a778e75295c86b906c7e8ee067c6a7dce7bf2983743"
+    "file": "apk/GooseTV-1.9.2.apk",
+    "sha256": "336134f8d811304507c006fb77ac6b9fd04bf6be20126a785ae002668e88a56e"
   },
   "webos": {
     "version": "0.2.0",
