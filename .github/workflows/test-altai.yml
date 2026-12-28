@@ -1,0 +1,21 @@
+name: Assemble signed test APK
+on:
+  push:
+    branches: [test-altai-30]
+    paths: ['parts/**']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -eu
+          cat parts/part[0-5] > GooseTV-Altai-30-Test.apk
+          echo '7287cf66feefb87f9750e39bc4b560cadbe2879393b972aad77fc7805a6e7845  GooseTV-Altai-30-Test.apk' | sha256sum -c -
+          git config user.name github-actions
+          git config user.email github-actions[bot]@users.noreply.github.com
+          git add -f GooseTV-Altai-30-Test.apk
+          git commit -m 'Provide verified Altai 30 test download'
+          git push origin HEAD:test-altai-30
