@@ -1,0 +1,54 @@
+name: Test Alpha 3 Classic
+on:
+  push:
+    branches: [altai-classic-31]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat parts/part[0-5] > Classic.apk
+          echo '38faec350420a5bd80b91ce8630a21451ad815a66c1c811d36c9e2766ef9bb12  Classic.apk' | sha256sum -c -
+          git fetch --depth=1 origin altai-download-30
+          git show FETCH_HEAD:GooseTV-Altai-30-Test.apk > Old.apk
+          sudo chmod 666 /dev/kvm
+          cat >/tmp/check.sh <<'END'
+          set -ex
+          pkg=ru.gusevmade.goosetv
+          adb root
+          adb wait-for-device
+          adb install Old.apk
+          adb install -r Classic.apk
+          for n in 1 2 3; do
+            adb shell am force-stop "$pkg"
+            echo "<map><int name='cinemaScene' value='$n'/><boolean name='useCinemaPacks' value='true'/><boolean name='splash' value='false'/></map>" >/tmp/home.xml
+            adb shell "mkdir -p /data/data/$pkg/shared_prefs"
+            adb push /tmp/home.xml /data/data/$pkg/shared_prefs/home.xml
+            adb shell "cd /data/data/$pkg && chown -R \$(stat -c %u .) shared_prefs && restorecon -R shared_prefs"
+            adb shell am start -W -n "$pkg/ru.moitv.launcher.MainActivity"
+            sleep 7
+            adb exec-out screencap -p > scene-$n.png
+            adb shell dumpsys media.player > player-$n.txt
+            sleep 9
+            adb exec-out screencap -p > after-$n.png
+            adb shell dumpsys activity activities | grep mResumedActivity | grep "$pkg"
+          done
+          adb logcat -d -b crash
+          END
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 29
+          arch: x86_64
+          script: bash /tmp/check.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scenes
+          path: |
+            scene-*.png
+            after-*.png
+            player-*.txt
