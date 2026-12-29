@@ -1,21 +1,30 @@
-name: Assemble signed test APK
+name: Altai installation test
 on:
   push:
     branches: [test-altai-30]
-    paths: ['parts/**']
 permissions:
-  contents: write
+  contents: read
 jobs:
-  assemble:
+  verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
       - run: |
-          set -eu
-          cat parts/part[0-5] > GooseTV-Altai-30-Test.apk
-          echo '7287cf66feefb87f9750e39bc4b560cadbe2879393b972aad77fc7805a6e7845  GooseTV-Altai-30-Test.apk' | sha256sum -c -
-          git config user.name github-actions
-          git config user.email github-actions[bot]@users.noreply.github.com
-          git add -f GooseTV-Altai-30-Test.apk
-          git commit -m 'Provide verified Altai 30 test download'
-          git push origin HEAD:test-altai-30
+          cat parts/part[0-5] > Altai.apk
+          echo '7287cf66feefb87f9750e39bc4b560cadbe2879393b972aad77fc7805a6e7845  Altai.apk' | sha256sum -c -
+          sudo chmod 666 /dev/kvm
+          cat > /tmp/test.sh <<'END'
+          set -ex
+          adb install Altai.apk
+          adb install -r Altai.apk
+          adb shell am start -W -n ru.gusevmade.goosetv/ru.moitv.launcher.MainActivity
+          sleep 17
+          adb logcat -d -b crash
+          adb shell dumpsys activity activities | grep mResumedActivity | grep ru.gusevmade.goosetv
+          END
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 29
+          arch: x86_64
+          script: bash /tmp/test.sh
